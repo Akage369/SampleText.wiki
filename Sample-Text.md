@@ -1,7 +1,21 @@
-![](https://25.media.tumblr.com/04a540d7a6ac6a42a84600a245344db1/tumblr_mm1ehhh9tf1r26gfbo1_500.gif)
+# Welcome to the "Sample Text" wiki!
 
-Welcome to the "Sample Text" wiki!
+## Super Soukoban
+Super Soukoban is a game from the 90s where the player has to resolve puzzles by moving boxes or creates in a warehouse, trying to get them to specific locations. 
+![alt text][screenshot]
 
-# Our goal
+[screenshot]: https://lh3.googleusercontent.com/proxy/laf14TQ5X_p3LEeVPgLVelWtKR2MiYjy_9LSuMUQZoNp96sP880CC3LTTp1km3ttCPysAfbBfBNmuFEOpkl1y7QqfFm7XCWyYl9C6OJcqsXz
 
-We are going to recreate Soukoban a 90s strategic game about pushing boxes and leaving them in the correct order.
+## Students involved
+We are a group of 5 members with their own roles:
+---
+Xavier Casadó (https://github.com/Akage369)
+---
+Joan Damiá (https://github.com/JoanDamia)
+---
+Pau Almendrote ()
+---
+Óscar Olmo (https://github.com/Fraghar)
+---
+Alejandro Belchí (https://github.com/Bright-Me)
+
