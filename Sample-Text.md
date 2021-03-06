@@ -18,3 +18,7 @@ We are a group of 5 members with their own roles:
 * Pau Almendrote (https://github.com/PauAl19).
 * Óscar Olmo (https://github.com/Fraghar).
 * Alejandro Belchí (https://github.com/Bright-Me).
+
+***
+
+## The index of sections
