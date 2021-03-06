@@ -9,15 +9,15 @@ Super Soukoban is a game from the 90s where the player has to resolve puzzles by
 [screenshot]: https://lh3.googleusercontent.com/proxy/laf14TQ5X_p3LEeVPgLVelWtKR2MiYjy_9LSuMUQZoNp96sP880CC3LTTp1km3ttCPysAfbBfBNmuFEOpkl1y7QqfFm7XCWyYl9C6OJcqsXz
 
 ## Students involved
-  We are a group of 5 members with their own roles:
+We are a group of 5 members with their own roles:
 ---
-  Xavier Casadó (https://github.com/Akage369)
+Xavier Casadó (https://github.com/Akage369)
 ---
-  Joan Damiá (https://github.com/JoanDamia)
+Joan Damiá (https://github.com/JoanDamia)
 ---
-  Pau Almendrote ()
+Pau Almendrote ()
 ---
-  Óscar Olmo (https://github.com/Fraghar)
+Óscar Olmo (https://github.com/Fraghar)
 ---
-  Alejandro Belchí (https://github.com/Bright-Me)
+Alejandro Belchí (https://github.com/Bright-Me)
 
