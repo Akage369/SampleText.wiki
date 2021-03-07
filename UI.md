@@ -11,9 +11,13 @@ In the pause menu there are 4 different options, restart the level, return to th
 # HUD Analysis
 ## In-Game HUD
 At the start of the game, we can see the character at a point in a room with several boxes which must be dragged to places marked by red dots.
+
 The room has brick walls that are distributed around the map forming rooms and obstacles that the player will have to face to finish the level.
+
 By placing the boxes on top of a red dot they darken to give the feeling that they are in the right place, even if they are on top of a dot the boxes can still be moved.
+
 Either in the upper right corner or in the upper left corner, a small HUD is displayed that shows the level you are playing, the number of steps the player has taken and the number of steps limit he can take before losing the level.
+
 At the end of the level two options are shown, go to the next level or return to the menu/level selector.
 ***
 # Spritesheet of all the UI elements
