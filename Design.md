@@ -31,3 +31,7 @@ The fact that the boxes and the walls are the biggest threats makes possible, ju
 |   Nothing   |   Select button   |   Enter key   |
 
 *Note: L and R buttons give the player the movement trhough the menu when all the levels are showed, since there are 50 levels in each pack up to 6 packs*
+
+![alt text](https://static.wikia.nocookie.net/nintendo/images/9/9f/SNES_controller.png/revision/latest?cb=20190105232306&path-prefix=en)
+
+ 
