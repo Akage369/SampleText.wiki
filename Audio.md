@@ -11,3 +11,5 @@
 ***
 ## FX
 We have a total of 25 different sounds
+![alt text](https://github.com/PauAl19/Music/tree/main/Music)
+![alt text](https://github.com/PauAl19/FX/tree/main/WAV)
