@@ -35,6 +35,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 *  CPU
 
    The Ricoh 5A22 is an 8/16-bit microprocessor produced by Ricoh for the SNES video game console. It is based on the 8/16-bit WDC 65C816, which was developed between 1982 and 1984 for the Apple IIGS personal computer. It has 92 instructions, an 8-bit data bus, a 16-bit accumulator, and a 24-bit address bus. The CPU runs between 1.79 MHz and 3.58 MHz.
+
    ![alt text](https://lh3.googleusercontent.com/proxy/XLtDw0T6fvhNL5JJNzStWp1q38q5WArStwnfQpfJMH1GPqgCpi460vNwZTzLjX4FhdKnY_zc_-bDR9-Js8aJIp_LVtoTaHH9NCWGLEEHpSp_gFuZ8k311fcDrONtyqPrbC0mLj0c4KKgiqRn1ZwX0iqlr9w)
 *  SHVC-VN
 * *CPU used: Ricoh 5A22
