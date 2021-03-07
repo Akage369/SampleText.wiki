@@ -10,7 +10,7 @@ Unfortunately, this game doesn't have a lot of concept art since it only was rel
 
 * This is the spritesheet of the game's intro
 
-![alt text]()
+![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818256368275423262/aaart_3.png)
 
 * This is the spritesheet of the different menus in the game
 
