@@ -7,7 +7,7 @@ Puzzle Game
 * Sokoban Palace, Sokoban Land, Soko-ban...(many diferent editions of the original game)
 * Cave Packer (2014)
 ***
-##Market Positioning
+## Market Positioning
 *  Designed for any kind of public, which is the usual positioning of a game which is totally focused on puzzles. 
 *  There are no awards for the game. However it tried to make a modernised version of the original sokoban, to make it more enjoyable and make it last for many years a s a quick form of entertainment.
 ***
