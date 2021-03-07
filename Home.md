@@ -4,9 +4,10 @@
 Super Soukoban is a game from the 90s where the player has to resolve puzzles by moving boxes or creates in a warehouse, trying to get them to specific locations within a limit number of steps. The game was developed by Thinking Rabbit and published by Pack-In-Video exclusively in Japan.
 
 
-![alt text][screenshot]
+![alt text][screenshot] ![alt text][snes]
 
 [screenshot]: https://lh3.googleusercontent.com/proxy/laf14TQ5X_p3LEeVPgLVelWtKR2MiYjy_9LSuMUQZoNp96sP880CC3LTTp1km3ttCPysAfbBfBNmuFEOpkl1y7QqfFm7XCWyYl9C6OJcqsXz
+[snes]: https://xtremeretro.com/wp-content/uploads/2017/10/Super-Nintendo-SNES-Console-16-bits-Pixel-Art-Xtreme-Retro.png
 
 ***
 
