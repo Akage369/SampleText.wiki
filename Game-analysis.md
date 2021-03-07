@@ -8,7 +8,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
 ![alt text](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2019/04/boxboy-boxgirl.jpg)
 
-* Sokoban Palace, Sokoban Land, Soko-ban...(many diferent editions of the original game)
+* Sokoban Palace, Sokoban Land, BoxyBoy(many diferent editions of the original game)
 * Cave Packer (2014)
 ***
 ## Market Positioning
