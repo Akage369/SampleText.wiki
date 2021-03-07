@@ -3,9 +3,34 @@ The background story of Super Soukoban is quite simple: Or protagonist Soukoban 
 ***
 ## Analysis of each level
    ### Level 1
+
    This is the first game you encounter at the start of the game, there are three boxes, three red dots meaning the place to where the boxes should be and the player has a limit of 90 steps. Since it's the first level, the boxes are located in specific positions so the player will know all the interactions with the map and the boxes and it will show him how to face the levels.
 
 ![alt text](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko.png)
+
+   ### Level 2
+
+   The map size, number of boxes, obstacles and number of steps has changed. Usually, the higher the level the palyer chooses, the more boxes will be, the map size increase and the number of steps too. Of course, the puzzle will be more difficult.
+
+![alt text](https://cdn.discordapp.com/attachments/331404478295179266/818231539619987456/unknown.png)
+
+   ### Level 3
+   
+   The map has changed its distribution again, now there are the same number of boxes, but the player has to do the puzzle in less steps.
+
+![alt text](https://cdn.discordapp.com/attachments/331404478295179266/818232849383424010/unknown.png)
+
+   ### Level 4
+
+   Here, the player is at stage 44, the number of boxes has only increased in 2, but the number of steps has doubled, it means that the difficulty is based more on the obstacles and the map layout rather than the number of boxes to move.
+
+![alt text](https://cdn.discordapp.com/attachments/331404478295179266/818234415104131093/unknown.png)
+
+   ### Level 5
+
+   The last level may be different for what people would think, but as mentioned before, the difficulty is based more on the map layout and the number of steps the palyer has. Compared to the last level, the number of boxes has decreased in 1 and the number of steps has decreased a lot, meaning that the player can't move as free as before and has to think before making the move.
+
+![alt text](https://cdn.discordapp.com/attachments/331404478295179266/818235617556693053/unknown.png)
 
 ***
 ## Gameplay
