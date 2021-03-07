@@ -17,7 +17,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
    The main goal is to keep clearing blocks as they appear in a random place of the grid, matching three or more blocks of the same color or symbol will clear them. If the player clears a line with blocks of the same colour and symbol the player gets extra points. The player can even move outside the grid but the blocks cannot; once you don't have enough space to move blocks, the game ends and a score is appeart based on what the player did.
 
-![alt text](https://www.mobygames.com/images/shots/s/458076-keeper-snes-screenshot-title-screen.jpg)
+   ![alt text](https://www.mobygames.com/images/shots/s/458076-keeper-snes-screenshot-title-screen.jpg)
 
 ***
 ## Market Positioning
