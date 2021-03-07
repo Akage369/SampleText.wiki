@@ -2,6 +2,10 @@
 The background story of Super Soukoban is quite simple: Or protagonist Soukoban (which in japanese means warehouse worker) sees a very actractive woman that he wants to seduce, and what he needs to do for making her get interested on him as a beautiful ecxpensive car. For being able to buy the car he has to work really hard in his job to earn money and finally buying the car he needs.
 ***
 ## Analysis of each level
+   ### Level 1
+   This is the first game you encounter at the start of the game, there are three boxes, three red dots meaning the place to where the boxes should be and the player has a limit of 90 steps. Since it's the first level, the boxes are located in specific positions so the player will know all the interactions with the map and the boxes and it will show him how to face the levels.
+
+![alt text](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko.png)
 
 ***
 ## Gameplay
