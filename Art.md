@@ -23,6 +23,6 @@ Unfortunately, this game doesn't have a lot of concept art since it only was rel
 ***
 # Level art
 
-The level art is less colorful and less saturated than the animations in the game, the predominant colour in the levels are browns and oranges, contrasted with a light blue that the main charachter's clothes are. All the levels use the same tiles, so there is only one tileset.
+The level art is less colorful and less saturated than the animations in the game, the predominant colour in the levels are browns and oranges, contrasted with a light blue that the main charachter's clothes are. All the levels use the same tiles, so there is only one tileset of the scene elements, boxes and spheres.
 
 ![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818259800499945513/spritesheet_sokoban_clone_1.png)
