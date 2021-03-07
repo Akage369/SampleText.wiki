@@ -1,8 +1,7 @@
 ## Genre
-Super Soukoban is an arcade puzzle videogame that consists in moving boxes or creates around the level to a specific area marked by a purple circles within a limited number of moves.
+Super Soukoban is an arcade puzzle video game that consists in moving boxes or creates around the level to a specific area marked by a purple circles within a limited number of moves.
 ***
 ## Similar games
-* Boxxle(1982)
 * Box Boy (a.k.a Sokoban world, 1990)
 * Sokoban Palace, Sokoban Land, Soko-ban...(many diferent editions of the original game)
 * Cave Packer (2014)
