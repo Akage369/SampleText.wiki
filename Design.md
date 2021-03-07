@@ -14,3 +14,10 @@ It looks pretty easy but there is a catch. There is a limit of steps per level, 
 The fact that the boxes and the walls are the biggest threats makes possible, just by changing the position of items in the level (the boxes, the player and the position where every box have to be placed) along with the walls, the creation of 300 diferent stages. 
 ***
 ## Controls
+
+|             |   Controller  |   Keyboard   |
+|-------------|---------------|--------------|
+|   Move up   |   Arrow up    |   Arrow up   |
+|   Move down   |   Arrow down   |   Arrow down   |
+|   Move left   |   Arrow left    |   Arrow left   |
+|   Move right   |   Arrow right    |   Arrow right   |
