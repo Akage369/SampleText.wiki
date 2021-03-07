@@ -4,7 +4,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 ## Similar games
 * BoxBoy! + BoxGirl! (BoxBoy! series)
 
-⋅⋅⋅ This is the last game of BoxBoy! series released in 2017 for Nintendo Switch. The main gameplay of this game is to resolve puzzles by creating a limited number of boxes that the level indicates you, here you can create single boxes or different structures by creating the boxes in different directions. The goal of the game is to meet your box partner at the end of the game once you completed all the levels. ··
+⋅⋅⋅ This is the last game of BoxBoy! series released in 2017 for Nintendo Switch. The main gameplay of this game is to resolve puzzles by creating a limited number of boxes that the level indicates you, here you can create single boxes or different structures by creating the boxes in different directions. The goal of the game is to meet your box partner at the end of the game once you completed all the levels.
 
 ![alt text](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2019/04/boxboy-boxgirl.jpg)
 
