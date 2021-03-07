@@ -6,7 +6,7 @@ Unfortunately, this game doesn't have a lot of concept art since it only was rel
 ![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818248514814476328/unknown.png)
 
 ***
-## sprites
+## Sprites
 
 * This is the spritesheet of the different menus in the game
 
