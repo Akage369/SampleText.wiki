@@ -21,7 +21,7 @@ Super Soukoban is a game from the 90s where the player has to resolve puzzles by
 ***
 
 ## Index
-1. [Welcome page](https://github.com/Akage369/SampleText/wiki/1.-Welcome-page) 
+1. [Home](https://github.com/Akage369/SampleText/wiki/1.-Welcome-page) 
 2. [Game analysis](https://github.com/Akage369/SampleText/wiki/2.-Game-analysis)
 3. [Design](https://github.com/Akage369/SampleText/wiki/3.-Design)
 4. [UI](https://github.com/Akage369/SampleText/wiki/4.-UI)
