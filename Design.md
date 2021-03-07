@@ -5,7 +5,7 @@ The background story of Super Soukoban is quite simple: Or protagonist Soukoban 
 
 ***
 ## Gameplay
-The gameplay of Super Soucoban follows a style based on very simple mechanics that can give hours and hours of entertainment just by changing each level design. The game is based on single player and the playable character is always the same, Soukoban. It's actually a predecessor of most mobile puzzle games. 
+The gameplay of Super Soukoban follows a style based on very simple mechanics that can give hours and hours of entertainment just by changing each level design. The game is based on single player and the playable character is always the same, Soukoban. It's actually a predecessor of most mobile puzzle games. 
 
 It has the opening screen and from there the player can choose to go play the game, which will lead him to a screen with many pages and 50 levels per page, each one being more difficult than the level before it. There is a clear objective in the game, which is repeated through the entire game: Soukoban (the playable character) must drag every box in the stage and put it in the place that is demanded (indicated with a purple spot). When the box is in the place where it belongs, it's color change to a dark brown (from a lighter one). 
 
