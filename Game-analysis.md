@@ -13,7 +13,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
    The original game was created in 1982 on computers by Thinking Rabbit as the publisher of the game. From there, around 7 Sokoban games were released exclusively in Japan until 1988 where the game "Souko-Ban" was released in the US. Every single game has the same mechanics as the Super Soukoban; a main character has to move boxes around a place with a limited number of moves and place them in a specific area defined.
 
-![alt text](https://upload.wikimedia.org/wikipedia/commons/4/4b/Sokoban_ani.gif)
+   ![alt text](https://upload.wikimedia.org/wikipedia/commons/4/4b/Sokoban_ani.gif)
    
 * Keeper (1993)
    Keeper is an action puzzle video game from Success that features a forest creature pushing colorful blocks around a 5x5 grid to clear them.
