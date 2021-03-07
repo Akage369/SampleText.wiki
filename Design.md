@@ -21,7 +21,7 @@ The fact that the boxes and the walls are the biggest threats makes possible, ju
 |   Move down   |   Arrow down   |   Arrow down   |
 |   Move left   |   Arrow left    |   Arrow left   |
 |   Move right   |   Arrow right    |   Arrow right   |
-|   Flip page of levels to the right   |   R button   |   S key   |   This option and the one below gives the player the option to move through levels from 50 to 50
+|   Flip page of levels to the right   |   R button   |   S key   |   
 |   Flip page of levels to the left   |   L button   |   A key   |
 |   Show up a menu of options   |   Start button   |   Space bar   |
 |   Confirm action   |   A button   |   V key   |
@@ -29,3 +29,5 @@ The fact that the boxes and the walls are the biggest threats makes possible, ju
 |   Nothing   |   Y button   |   X key   |
 |   Nothing   |   X button   |   D key   |
 |   Nothing   |   Select button   |   Enter key   |
+
+*Note: L and R buttons give the player the movement trhough the menu when all the levels are showed, since there are 50 levels in each pack up to 6 packs*
