@@ -57,7 +57,9 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
 ***
 ## History of the game
-*  Date of Release: January 29th in 1993.
-*  Developed by Thinking Rabbit
-*  Original game released in 1982, created by Hiroyuki Imabayashi
-*  The original game sold over 400.000 copies in japan before taking it to USA. It's impact was enough to make the game had plenty of sequels and diferent versions, one of them, Super Socoban.
+
+Super Soukoban was released in Japan in January 29th, 1993 for the SNES. The game was developed by Thinking Rabbit like previous games and published by Pack-In-Video, a company who published tons of games for the Facom.
+
+The original game was released in 1982 on home computers like the NEC PC-8801 in Japan, it was a game so simple and fun that evolved into a franchise and a type of video games. Nowadays, there's still games of this franchise, being the last one released Sokoban Touch, released in Japand and US for Android and iOS and developed by the same company as the beginning.
+
+The original game sold over 400.000 copies in japan before taking it to USA. It's impact was enough to make the game had plenty of sequels and diferent versions, being one of them, Super Socoban.
