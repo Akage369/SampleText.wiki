@@ -1,10 +1,16 @@
 ## Narrative structure
-
+The background story of Super Soukoban is quite simple: Or protagonist Soukoban (which in japanese means warehouse worker) sees a very actractive woman that he wants to seduce, and what he needs to do for making her get interested on him as a beautiful ecxpensive car. For being able to buy the car he has to work really hard in his job to earn money and finally buying the car he needs.
 ***
 ## Analysis of each level
 
 ***
 ## Gameplay
+The gameplay of Super Soucoban follows a style based on very simple mechanics that can give hours and hours of entertainment just by changing each level design. The game is based on single player and the playable character is always the same, Soukoban. It's actually a predecessor of most mobile puzzle games. 
 
+It has the opening screen and from there the player can choose to go play the game, which will lead him to a screen with many pages and 50 levels per page, each one being more difficult than the level before it. There is a clear objective in the game, which is repeated through the entire game: Soukoban (the playable character) must drag every box in the stage and put it in the place that is demanded (indicated with a purple spot). When the box is in the place where it belongs, it's color change to a dark brown (from a lighter one). 
+
+It looks pretty easy but there is a catch. There is a limit of steps per level, this means that the player has to follow a specified route to compleate the level, because if he fails and misses the correct path, he will probably exceed the limit of footsteps he can make. To be succed, the player has to make sure that knows the correct path. The greatest threat of the player are the boxes combined with narrow corridors and the failure of the player. That is very interesting for such a simple game, because the player is it's own enemy, if he/she drags a box to the wrong place, all the level could already be lost. 
+
+The fact that the boxes and the walls are the biggest threats makes possible, just by changing the position of items in the level (the boxes, the player and the position where every box have to be placed) along with the walls, the creation of 300 diferent stages. 
 ***
 ## Controls
