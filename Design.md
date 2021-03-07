@@ -30,7 +30,7 @@ The fact that the boxes and the walls are the biggest threats makes possible, ju
 |   Nothing   |   X button   |   D key   |
 |   Nothing   |   Select button   |   Enter key   |
 
-*Note: L and R buttons give the player the movement trhough the menu when all the levels are showed, since there are 50 levels in each pack up to 6 packs*
+*Note: L and R buttons give the player the movement trhough the menu when all the levels are shown, since there are 50 levels in each pack up to 6 packs. A and B buttons are meant to be used when the menu is shown*
 
 ![alt text](https://cdn02.nintendo-europe.com/media/images/08_content_images/others_2/CI_NSwitch_Exclusive_Offers_Product-Slide_SNES_03.jpg)
 
