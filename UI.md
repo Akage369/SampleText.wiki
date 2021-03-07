@@ -1,20 +1,20 @@
-## Workflow of menus
-###### Start and Main Menu
+# Workflow of menus
+## Start and Main Menu
 When you start the game, you can see an animation as an introduction to the game, when you finish the animation the home screen appears.
 This has the title of the game in Japanese, below a small box with a small menu that gives you the option to play the game with 1 player or 2 players and the map editor, below this small menu are the companies responsible for developing the game.
-###### Level Selector
+## Level Selector
 When you start either the 1 player or 2 player mode, the level selector screen is displayed, where you can choose between one of the 50 levels of the game.
-###### Pause Menu
+## Pause Menu
 In the pause menu there are 4 different options, restart the level, return to the level selector, show the solution of the level, and finally, return to the Main Menu
 
 ***
-## HUD Analysis
-###### In-Game HUD
+# HUD Analysis
+## In-Game HUD
 At the start of the game, we can see the character at a point in a room with several boxes which must be dragged to places marked by red dots.
 The room has brick walls that are distributed around the map forming rooms and obstacles that the player will have to face to finish the level.
 By placing the boxes on top of a red dot they darken to give the feeling that they are in the right place, even if they are on top of a dot the boxes can still be moved.
 Either in the upper right corner or in the upper left corner, a small HUD is displayed that shows the level you are playing, the number of steps the player has taken and the number of steps limit he can take before losing the level.
 At the end of the level two options are shown, go to the next level or return to the menu/level selector.
 ***
-## Spritesheet of all the UI elements
+# Spritesheet of all the UI elements
 
