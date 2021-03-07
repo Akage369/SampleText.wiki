@@ -1,7 +1,7 @@
 # Welcome to the "Sample Text" wiki!
 
 ## Super Soukoban
-Super Soukoban is a game from the 90s where the player has to resolve puzzles by moving boxes or creates in a warehouse, trying to get them to specific locations. 
+Super Soukoban is a game from the 90s where the player has to resolve puzzles by moving boxes or creates in a warehouse, trying to get them to specific locations within a limit number of steps. The game was developed by Thinking Rabbit and published by Pack-In-Video exclusively in Japan.
 
 
 ![alt text][screenshot]
