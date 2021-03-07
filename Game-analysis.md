@@ -50,7 +50,9 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
    ![alt text](https://camo.githubusercontent.com/c7073c66a0d3073c4c6510c3b5f7840d7ba56ebf74c29d58f6939d7b01c92d9f/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f392f39312f354337372d30315f30312e6a7067)
 
 *  Resolution and FPS
+
    The original resolution for the SNES is 256x224 pixels. 
+
    The SNES console was able to run 4 frames per second.
 
 ***
