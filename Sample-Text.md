@@ -21,3 +21,7 @@ Super Soukoban is a game from the 90s where the player has to resolve puzzles by
 ***
 
 ## The index of sections
+
+
+***
+##  Team Photo
