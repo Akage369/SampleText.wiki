@@ -11,6 +11,7 @@ This has the title of the game in Japanese, below a small box with a small menu 
 When you start either the 1 player or 2 player mode, the level selector screen is displayed, where you can choose between one of the 50 levels of the game.
 ## Pause Menu
 In the pause menu there are 4 different options, restart the level, return to the level selector, show the solution of the level, and finally, return to the Main Menu
+
 ![alt text](https://www.romhacking.net/translations/snes/images/3313screenshot1.png)
 ***
 # HUD Analysis
