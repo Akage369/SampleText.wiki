@@ -8,7 +8,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
 ![alt text](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2019/04/boxboy-boxgirl.jpg)
 
-* Sokoban Palace, Sokoban Land, BoxyBoy(many diferent editions of the original game)
+* ### Sokoban Palace, Sokoban Land, BoxyBoy(many diferent editions of the original game)
 
    All this game mentioned and more of them with the name "Soukoban" in it have a lot of similarities since it worked more of like a saga over the years.
 
@@ -16,7 +16,7 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
    ![alt text](https://upload.wikimedia.org/wikipedia/commons/4/4b/Sokoban_ani.gif)
    
-* Keeper (1993)
+* ### Keeper (1993)
 
    Keeper is an action puzzle video game from Success that features a forest creature pushing colorful blocks around a 5x5 grid to clear them.
 
@@ -28,8 +28,8 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 
 ***
 ## Market Positioning
-*  Designed for any kind of public, which is the usual positioning of a game which is totally focused on puzzles. 
-*  There are no awards for the game. However it tried to make a modernised version of the original sokoban, to make it more enjoyable and make it last for many years as a quick form of entertainment.
+* Super Soukoban was released in 1993 only in Japan. Since the SNES was launched a year before, Super Soukoban didn't impacted the market. The game was planned to be played by all kind of people, from the youngest, to the oldest with just your own brain as your opponent. Since it's a puzzle game, its future was good enough for what it is.
+*  The game itself didn't recieve any award, but many magazines reviewed this game with high scores, classifying it as pure, simple, challenging and enjoyable.
 ***
 ## Technical profile
 *  SFC Nes: 16 bits
