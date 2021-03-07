@@ -8,6 +8,10 @@ Unfortunately, this game doesn't have a lot of concept art since it only was rel
 ***
 # Sprites
 
+* This is the spritesheet of the game's intro
+
+![alt text]()
+
 * This is the spritesheet of the different menus in the game
 
 ![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818243280880926761/sprites_buenardos_de_verdad.png)
