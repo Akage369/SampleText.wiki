@@ -16,7 +16,7 @@ Unfortunately, this game doesn't have a lot of concept art since it only was rel
 
 ![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818243280880926761/sprites_buenardos_de_verdad.png)
 
-* Spritesheet of the main character in the game, boxes, walls and spheres
+* Spritesheet of the main character in the game looking at the four directions, walking and pushing boxes
 
 ![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818259534610694154/spritesheet_sokoban_clone.png)
 
