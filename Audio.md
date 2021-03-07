@@ -10,3 +10,4 @@
 | Level Failed Screen | Level Failed Theme      |    ![alt text](https://cdn.discordapp.com/attachments/818237646945517608/818249653966471168/nivel_fallido.png) |
 ***
 ## FX
+We have a total of 25 different sounds
