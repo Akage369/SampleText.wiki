@@ -9,6 +9,8 @@ This has the title of the game in Japanese, below a small box with a small menu 
 ![alt text](https://r.mprd.se/media/images/35893-Super_Soukoban_(Japan)-1460257496-thumb.png)
 ## Level Selector
 When you start either the 1 player or 2 player mode, the level selector screen is displayed, where you can choose between one of the 50 levels of the game.
+
+![alt text](https://cdn.discordapp.com/attachments/696029885457498206/818236803453550682/Captura_de_pantalla_2021-03-07_192023.png)
 ## Pause Menu
 In the pause menu there are 4 different options, restart the level, return to the level selector, show the solution of the level, and finally, return to the Main Menu
 
@@ -31,4 +33,4 @@ Either in the upper right corner or in the upper left corner, a small HUD is dis
 
 At the end of the level two options are shown, go to the next level or return to the menu/level selector.
 
-
+![alt text](https://cdn.discordapp.com/attachments/696029885457498206/818236805601296405/Captura_de_pantalla_2021-03-07_203536.png)
