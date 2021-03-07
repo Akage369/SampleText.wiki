@@ -30,6 +30,6 @@ Super Soukoban is a game from the 90s where the player has to resolve puzzles by
 
 ***
 ##  Team Photo
-![alt text][screenshot]
+![alt text][team photo]
 
-[screenshot]: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/-Insert_image_here-.svg/1280px--Insert_image_here-.svg.png
+[team photo]: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/-Insert_image_here-.svg/1280px--Insert_image_here-.svg.png
