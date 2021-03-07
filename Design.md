@@ -15,9 +15,17 @@ The fact that the boxes and the walls are the biggest threats makes possible, ju
 ***
 ## Controls
 
-|             |   Controller  |   Keyboard   |
+|             |   SNES Controller  |   Keyboard   |
 |-------------|---------------|--------------|
 |   Move up   |   Arrow up    |   Arrow up   |
 |   Move down   |   Arrow down   |   Arrow down   |
 |   Move left   |   Arrow left    |   Arrow left   |
 |   Move right   |   Arrow right    |   Arrow right   |
+|   Flip page of levels to the right   |   R button   |   S key   |
+|   Flip page of levels to the left   |   L button   |   A key   |
+|   Show up a menu of options   |   Start button   |   Space bar   |
+|   Confirm action   |   A button   |   V key   |
+|   Cancel action   |   B button   |   C key   |
+|   Nothing   |   Y button   |   X key   |
+|   Nothing   |   X button   |   D key   |
+|   Nothing   |   Select button   |   Enter key   |
