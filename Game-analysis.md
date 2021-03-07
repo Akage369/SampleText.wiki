@@ -37,9 +37,22 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
    The Ricoh 5A22 is an 8/16-bit microprocessor produced by Ricoh for the SNES video game console. It is based on the 8/16-bit WDC 65C816, which was developed between 1982 and 1984 for the Apple IIGS personal computer. It has 92 instructions, an 8-bit data bus, a 16-bit accumulator, and a 24-bit address bus. The CPU runs between 1.79 MHz and 3.58 MHz.
 
    ![alt text](https://lh3.googleusercontent.com/proxy/XLtDw0T6fvhNL5JJNzStWp1q38q5WArStwnfQpfJMH1GPqgCpi460vNwZTzLjX4FhdKnY_zc_-bDR9-Js8aJIp_LVtoTaHH9NCWGLEEHpSp_gFuZ8k311fcDrONtyqPrbC0mLj0c4KKgiqRn1ZwX0iqlr9w)
-*  SHVC-VN
-* *CPU used: Ricoh 5A22
-* Sprite limit: 128, 32 per line
+*  Sound
+
+   The Nintendo S-SMP or SONY SPC700 is the 8 bit audio chip designed by Ken Kutaragi, it is used with a DSP, both made by Sony. The chip contains 64KB of RAM and runs at 2.04 MHz, it has six registers and can execute 256 opcodes.
+
+   ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/S-SMP_01.jpg/220px-S-SMP_01.jpg)
+
+*  Video
+
+   the Picture Porcessing Unit (PPU) consists of two separate IC packages, it has 544 bytes of object attribute memory (OAM) for storing sprite data and 256x15 bits of color generator RAM (CGRAM). This CGRAM can display up to 32.768 possible colors. The PPU is locked by the same signal as the CPU and generates a pixel every two or four cycles. Eight video modes are available to the programmer.
+
+   ![alt text](https://camo.githubusercontent.com/c7073c66a0d3073c4c6510c3b5f7840d7ba56ebf74c29d58f6939d7b01c92d9f/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f392f39312f354337372d30315f30312e6a7067)
+
+*  Resolution and FPS
+   The original resolution for the SNES is 256x224 pixels. 
+   The SNES console was able to run 4 frames per second.
+
 ***
 ## History of the game
 *  Date of Release: January 29th in 1993.
