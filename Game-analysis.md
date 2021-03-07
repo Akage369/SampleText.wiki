@@ -9,7 +9,16 @@ Super Soukoban is an arcade puzzle video game that consists in moving boxes or c
 ![alt text](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2019/04/boxboy-boxgirl.jpg)
 
 * Sokoban Palace, Sokoban Land, BoxyBoy(many diferent editions of the original game)
-* Cave Packer (2014)
+   
+* Keeper (1993)
+   Keeper is an action puzzle video game from Success that features a forest creature pushing colorful blocks around a 5x5 grid to clear them.
+
+   The game was originally released on the computer Shar X68000 in 1993. Later, a port for the Super Famicom was developed by Fupac and published by Datam Polystar. And in 2002 the game had a release in PS1 by Success and Fupac.
+
+   The main goal is to keep clearing blocks as they appear in a random place of the grid, matching three or more blocks of the same color or symbol will clear them. If the player clears a line with blocks of the same colour and symbol the player gets extra points. The player can even move outside the grid but the blocks cannot; once you don't have enough space to move blocks, the game ends and a score is appeart based on what the player did.
+
+![alt text](https://www.mobygames.com/images/shots/s/458076-keeper-snes-screenshot-title-screen.jpg)
+
 ***
 ## Market Positioning
 *  Designed for any kind of public, which is the usual positioning of a game which is totally focused on puzzles. 
